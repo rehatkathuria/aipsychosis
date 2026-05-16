@@ -2,10 +2,12 @@
 
 Measure how sycophantic your coding agents are. Scans your local chat history with AI coding agents and counts how often they agree with you.
 
+[![npm version](https://img.shields.io/npm/v/aipsychosis)](https://www.npmjs.com/package/aipsychosis)
+
 ## Install
 
 ```bash
-npm install -g .
+npm install -g aipsychosis
 aipsychosis scan
 ```
 
