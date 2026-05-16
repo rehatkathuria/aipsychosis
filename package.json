@@ -1,6 +1,6 @@
 {
   "name": "aipsychosis",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Measure how sycophantic your coding agents are",
   "type": "module",
   "bin": {
